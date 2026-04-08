@@ -1,0 +1,13 @@
+{
+  "name": "galactic-sandwich-protocol",
+  "version": "1.0.0",
+  "description": "Humorous, pop-culture-heavy sample repository for UI screenshots, demos, and ads.",
+  "main": "index.js",
+  "scripts": {
+    "make-sammich": "echo 'Sammich constructed. It monologues briefly about its tragic backstory.'",
+    "test": "echo 'Error: lettuce self-awareness detected!' && exit 1"
+  },
+  "keywords": ["sandwich", "space", "sammich", "pop-culture"],
+  "author": "Galactic Sandwich Council",
+  "license": "GPL"
+}
